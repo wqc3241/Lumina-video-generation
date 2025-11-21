@@ -1,0 +1,5 @@
+{
+  "name": "Lumina AI Video Studio",
+  "description": "Professional AI video generator utilizing Google Veo for visuals and Gemini TTS for voiceovers. Transform ideas into cinematic content in seconds.",
+  "requestFramePermissions": []
+}
